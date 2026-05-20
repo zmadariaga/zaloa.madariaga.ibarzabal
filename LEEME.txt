@@ -1,0 +1,27 @@
+PORTFOLIO · Zaloa Madariaga — ESTRUCTURA CORREGIDA
+===================================================
+
+ÁRBOL DE ARCHIVOS (así debe quedar en GitHub):
+
+  index.html          <- la web
+  images/             <- 72 fotos (cada sección en ES, EU y EN)
+  Portfolio_..._ES.pdf
+  Portfolio_..._EU.pdf
+  Portfolio_..._EN.pdf
+  LEEME.txt
+
+** CLAVE: la carpeta images/ va AL LADO del index.html, NO dentro
+   de otra carpeta. El HTML busca las fotos en "images/...". **
+
+----------------------------------------------------------
+SUBIR A GITHUB PAGES (resumen)
+----------------------------------------------------------
+1. github.com -> + -> New repository -> nombre "portfolio" -> Public.
+2. Add file -> Upload files -> arrastra index.html Y la carpeta images
+   (y los PDFs si quieres). Commit changes.
+3. Settings -> Pages -> Branch: main + /(root) -> Save.
+4. Espera 1-2 min -> tu web: https://zmadariaga.github.io/portfolio/
+
+DATOS: zmadariaga@gmail.com · 646 218 511
+GitHub: github.com/zmadariaga/zaloa.madariaga.ibarzabal
+LinkedIn: in/zaloa-madariaga-ibarzabal-a24075382
